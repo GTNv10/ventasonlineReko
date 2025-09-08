@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Química Reko - Proveedores Industriales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <img src="llogo.png" alt="llogo" class="logo">
+            <nav>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#products">Nuestras Líneas</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                     
+<p>
+    Productos químicos de limpieza para uso general y automotor. 
+    
+    Comprá online en pocas unidades o pedí cotización mayorista con descuentos exclusivos.
+</p>
+
+                </p>
+                <a href="#products" class="btn">Ver Productos</a>
+            </div>
+        </section>
+
+        <section id="products" class="container">
+            <h2>Explore Nuestras Líneas de Productos</h2>
+            <p>Seleccione una categoría para ver el catálogo detallado.</p>
+            <div id="category-buttons" class="category-filters">
+                </div>
+            <div id="product-display">
+                </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Contacte con un Asesor</h2>
+                <p>Estamos listos para atender su consulta.</p>
+                <div class="contact-info">
+                    <p><strong>Celular Ventas:</strong> +54 9 11 1234-5678</p>
+                    <p><strong>Atención al Cliente:</strong> +54 9 11 8765-4321</p>
+                    <p><strong>Correo Electrónico:</strong> ventas@quimicareko.com</p>
+                    <p><strong>Horarios:</strong> Lunes a Viernes de 8:00 a 17:00 hs.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-icon" class="cart-icon-container">
+        🛒
+        <span id="cart-count">0</span>
+    </div>
+
+    <div id="cart-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <span id="close-modal" class="close-button">&times;</span>
+            <h2>Resumen del Pedido</h2>
+            <div id="cart-items">
+                <p>Tu carrito está vacío.</p>
+            </div>
+            <hr>
+            <div id="cart-total" class="cart-total">
+                <strong>Total Estimado: $0.00</strong>
+            </div>
+            <button id="send-whatsapp" class="btn btn-whatsapp">✅ Enviar Pedido por WhatsApp</button>
+            <button id="clear-cart" class="btn btn-secondary">Vaciar Carrito</button>
+        </div>
+    </div>
+
+</body>
+</html>
